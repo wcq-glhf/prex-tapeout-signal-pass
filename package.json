@@ -1,0 +1,13 @@
+{
+  "name": "prex-tapeout-signal-pass",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public circuit and read-only demonstration client for PREX Signal Pass on X Layer.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "verify:demo": "node scripts/verify-demo.mjs"
+  }
+}
